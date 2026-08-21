@@ -16,3 +16,9 @@ Tech Stack
 
 Language: Java
 GUI Framework: Java Swing / AWT
+
+Controls
+
+Spacebar / Left Mouse Click: Jump / Flap Wings
+
+R Key: Restart game after Game Over
